@@ -2,6 +2,14 @@
 
 Generate stylized maps of signal-dense street intersections from OpenStreetMap.
 
+| Baltimore | ![Washington Place and Mount Vernon Place](demo/baltimore/mount-vernon.png) | ![Loch Raven and The Alameda](demo/baltimore/loch-raven.png) | ![33rd and Hillen](demo/baltimore/33rd.png) | ![Liberty Heights and Reisterstown](demo/baltimore/liberty-heights.png) |
+| :--- | :---: | :---: | :---: | :---: |
+| | Washington Pl & Mount Vernon Pl | Loch Raven & The Alameda | 33rd & Hillen | Liberty Heights & Reisterstown |
+| **Philly** | ![Broad and Fitzwater](demo/philadelphia/broad.png) | ![Fairmount and Pennsylvania](demo/philadelphia/fairmount.png) | ![Ridge and Spring Garden](demo/philadelphia/ridge.png) | ![33rd and Girard](demo/philadelphia/33rd.png) |
+| | Broad & Fitzwater | Fairmount & Pennsylvania | Ridge & Spring Garden | 33rd & Girard |
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
 The repository now follows a simple scientific workflow layout:
 
 ```text
